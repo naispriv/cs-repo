@@ -236,9 +236,9 @@
     {
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
         "apiVersion": 1,
-        "fileHash": "sha256-140a98b37821bce1a54a1a63b9c7c761d745b4b8ea235b52e6e0f9ec68b31d80",       
+        "fileHash": "sha256-9fded46729e1f1532380643d551ebc1886957ca5b14fb73584c31ceefdaf4875",       
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "fileSize": 2252399,
+        "fileSize": 2254360,
         "status": 1,
         "language": "en",
         "authors": [
@@ -252,7 +252,7 @@
             "Cartoon",
             "TvSeries"
         ],
-        "version": 717,
+        "version": 718,
         "internalName": "StreamPlay",
         "description": "#1 best extention based on MultiAPI",
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
