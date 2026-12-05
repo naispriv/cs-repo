@@ -217,9 +217,9 @@
     {
         "iconUrl": "https://i.ibb.co.com/9HDVpFFT/layarkaca.png",
         "apiVersion": 1,
-        "fileHash": "sha256-4cac03b71edf32ebbadd5cd9433164ac33509eb7274d9ce3e1339c71f0c0cf40",       
+        "fileHash": "sha256-ef0e4c536f7c453258ddc19d2be32b26ae27bbf474e7c6c97a17b69735e6c2ca",       
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "fileSize": 122820,
+        "fileSize": 121012,
         "status": 1,
         "language": "id",
         "authors": [
@@ -238,9 +238,9 @@
     {
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
         "apiVersion": 1,
-        "fileHash": "sha256-7168d4fbf734005a6f120962ffe8a2c1788e8770dc51a28ffc17acd2ccfeb952",       
+        "fileHash": "sha256-e95434e2e9f3bb358bee76c6a6d365f005877169c926ccbc611d820c1cdc2bb1",       
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "fileSize": 2362471,
+        "fileSize": 2446192,
         "status": 1,
         "language": "en",
         "authors": [
@@ -254,7 +254,7 @@
             "Cartoon",
             "TvSeries"
         ],
-        "version": 723,
+        "version": 732,
         "internalName": "StreamPlay",
         "description": "#1 best extention based on MultiAPI",
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
@@ -262,10 +262,10 @@
     },
     {
         "iconUrl": "https://i.ibb.co.com/xtyf1WFY/idlix.png",
-        "fileHash": "sha256-1ee1b95b887c599b9a1bd29c90be6cfd9181fa5ee87625454391220c929f2aeb",
+        "fileHash": "sha256-c167842ea477ff0582902dbdedd507b46bc17dcba55c8e068e81af03707000cf",
         "apiVersion": 1,
         "repositoryUrl": "https://naisflix.xo.je/z/",
-        "fileSize": 231163,
+        "fileSize": 229587,
         "status": 1,
         "language": "id",
         "authors": [
