@@ -217,9 +217,9 @@
     {
         "iconUrl": "https://i.ibb.co.com/9HDVpFFT/layarkaca.png",
         "apiVersion": 1,
-        "fileHash": "sha256-1934c128d0e9cff62bdff31585cecf2f2cfda6739edb1b151aa041a1ee20d95c",       
+        "fileHash": "sha256-d7f073826d79ff841fb5a5450073713c9d0c385bbafa8bf09bde5db948676637",       
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "fileSize": 138444,
+        "fileSize": 209072,
         "status": 1,
         "language": "id",
         "authors": [
@@ -230,7 +230,7 @@
             "Movie",
             "TvSeries"
         ],
-        "version": 10,
+        "version": 11,
         "internalName": "LayarKacaProvider",
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/LayarKacaProvider.cs3",
         "name": "LayarKacaProvider"
@@ -238,9 +238,9 @@
     {
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
         "apiVersion": 1,
-        "fileHash": "sha256-b329b5ba730c137b1894b0156520ac6a4d8776eea3ccd2e1422a6ccb4d0cc47b",       
+        "fileHash": "sha256-a77a11fd72aa825b5e6bdcfc19b2718177f49bb41d50648e864d11bd0e63b9fb",       
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "fileSize": 2485045,
+        "fileSize": 2543503,
         "status": 1,
         "language": "en",
         "authors": [
@@ -254,7 +254,7 @@
             "Cartoon",
             "TvSeries"
         ],
-        "version": 741,
+        "version": 743,
         "internalName": "StreamPlay",
         "description": "#1 best extention based on MultiAPI",
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
@@ -262,10 +262,10 @@
     },
     {
         "iconUrl": "https://i.ibb.co.com/xtyf1WFY/idlix.png",
-        "fileHash": "sha256-3d1c7dae3a7f4313de3721074f61e60c4f466e3d85fc54ee50629b8762952221",
+        "fileHash": "sha256-8838d3bdaa7b5e2f08c2585a6a0765dec44a64c0eed70402caeabccf9cb33fc7",
         "apiVersion": 1,
         "repositoryUrl": "https://naisflix.xo.je/z/",
-        "fileSize": 247859,
+        "fileSize": 317777,
         "status": 1,
         "language": "id",
         "authors": [
@@ -278,7 +278,7 @@
             "Anime",
             "Movie"
         ],
-        "version": 28,
+        "version": 29,
         "internalName": "Idlix",
         "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IdlixProvider.cs3",
         "name": "Idlix"
