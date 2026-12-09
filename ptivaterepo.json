@@ -217,9 +217,9 @@
     {
         "iconUrl": "https://i.ibb.co.com/9HDVpFFT/layarkaca.png",
         "apiVersion": 1,
-        "fileHash": "sha256-d7f073826d79ff841fb5a5450073713c9d0c385bbafa8bf09bde5db948676637",       
+        "fileHash": "sha256-367666770b7059efd5a9517d8335a83886909c172b0d79e1a6ce130c00062c06",       
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "fileSize": 209072,
+        "fileSize": 208937,
         "status": 1,
         "language": "id",
         "authors": [
@@ -238,9 +238,9 @@
     {
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
         "apiVersion": 1,
-        "fileHash": "sha256-a77a11fd72aa825b5e6bdcfc19b2718177f49bb41d50648e864d11bd0e63b9fb",       
+        "fileHash": "sha256-0fe278bd11a5d2acf2d374d2f7fa8d884bdf3d83fb081dc7118c21536668f967",       
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "fileSize": 2543503,
+        "fileSize": 2543512,
         "status": 1,
         "language": "en",
         "authors": [
@@ -262,10 +262,10 @@
     },
     {
         "iconUrl": "https://i.ibb.co.com/xtyf1WFY/idlix.png",
-        "fileHash": "sha256-8838d3bdaa7b5e2f08c2585a6a0765dec44a64c0eed70402caeabccf9cb33fc7",
+        "fileHash": "sha256-da83ea264062b000ac8f19c849fab5ec067245f37fda90d90600719197006d20",
         "apiVersion": 1,
         "repositoryUrl": "https://naisflix.xo.je/z/",
-        "fileSize": 317777,
+        "fileSize": 317671,
         "status": 1,
         "language": "id",
         "authors": [
