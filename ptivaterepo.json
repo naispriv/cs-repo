@@ -1,8 +1,8 @@
 [
     {
-        "url": "https://raw.githubusercontent.com/bikinveo-hash/RepairPremium_Repo/builds/Moviebox.cs3",
-    "status": 0,
-    "version": 24,
+        "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/MovieBox.cs3",
+    "status": 1,
+    "version": 6,
     "name": "MovieBox",
     "internalName": "MovieBox",
     "description": "MovieBox HD",
@@ -11,7 +11,7 @@
     ],
     "fileSize": 122372,
     "repositoryUrl": "https://naisflix.xo.je/z/",
-    "language": "en",
+    "language": "id",
     "tvTypes": [
       "AsianDrama",
       "TvSeries",
@@ -19,7 +19,7 @@
     ],
     "iconUrl": "https://i.ibb.co.com/YFbP1FSr/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-80a2329b6224aebafae628b1fca257277c52d5795c87ae38a842aec536eb3998"
+    "fileHash": "sha256-ffea6b3a3a56a9dec191ca070ebdcbe70733f2920a0e32bd97712581455dff8e"
     },
     {
         "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
@@ -231,7 +231,7 @@
         ],
         "version": 11,
         "internalName": "LayarKacaProvider",
-        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/LayarKacaProvider.cs3",
+        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1497/LayarKacaProvider.cs3",
         "name": "LayarKacaProvider"
     },
     {
@@ -256,7 +256,7 @@
         "version": 778,
         "internalName": "StreamPlay",
         "description": "#1 best extention based on MultiAPI",
-        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/StreamPlay.cs3",
+        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1497/StreamPlay.cs3",
         "name": "StreamPlay"
     },
     {
@@ -279,7 +279,7 @@
         ],
         "version": 31,
         "internalName": "Idlix",
-        "url": "https://raw.githubusercontent.com/phisher98/cloudstream-extensions-phisher/builds/IdlixProvider.cs3",
+        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1497/IdlixProvider.cs3",
         "name": "Idlix"
     },
     {
