@@ -1,7 +1,7 @@
 [
     {
         "url": "https://raw.githubusercontent.com/bikinveo-hash/RepairPremium_Repo/builds/Moviebox.cs3",
-    "status": 1,
+    "status": 0,
     "version": 24,
     "name": "MovieBox",
     "internalName": "MovieBox",
@@ -26,7 +26,7 @@
         "apiVersion": 1,
         "repositoryUrl": "https://naisflix.xo.je/z/",
         "fileSize": 75157,
-        "status": 0,
+        "status": 1,
         "language": "id",
         "authors": [
             "Hexated",
@@ -37,10 +37,9 @@
             "Movie"            
         ],
         "version": 1,
-        "internalName": "Moviebox",
-         "description": "Netnaija,Sflix(Untuk Moviebox error play)",       
-        "url": "https://raw.githubusercontent.com/Asm0d3usX/CloudX/builds/Moviebox.cs3",
-        "name": "Moviebox"
+        "internalName": "Netnaija",       
+        "url": "https://github.com/naispriv/cs-repo/raw/refs/heads/main/moviebox.cs3",
+        "name": "Netnaija"
     },   
     {
         "iconUrl": "https://i.ibb.co.com/YFbP1FSr/icon.png",
@@ -49,7 +48,7 @@
         "fileHash": "sha256-902b30af1faf8af2144604a73e91df7dc1fb282ed53eabd9573494408f76b0fe",       
         "repositoryUrl": "https://naisflix.xo.je/z/",
         "fileSize": 41940,
-        "status": 1,
+        "status": 0,
         "language": "id",
         "authors": [
             "NivinCNC,Phisher98"
@@ -66,7 +65,7 @@
     },
     {
         "url": "https://raw.githubusercontent.com/bikinveo-hash/RepairPremium_Repo/builds/Sflix.cs3",
-    "status": 1,
+    "status": 0,
     "version": 3,
     "name": "Sflix",
     "internalName": "Sflix",
