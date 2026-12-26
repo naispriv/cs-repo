@@ -36,9 +36,9 @@
             "TvSeries",
             "Movie"            
         ],
-        "version": 1,
+        "version": 2,
         "internalName": "Netnaija",       
-        "url": "https://github.com/naispriv/cs-repo/raw/refs/heads/main/moviebox.cs3",
+        "url": "https://github.com/naispriv/cs-repo/raw/refs/heads/main/Netnaija.cs3",
         "name": "Netnaija"
     },   
     {
