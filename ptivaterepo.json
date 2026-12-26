@@ -36,7 +36,7 @@
             "TvSeries",
             "Movie"            
         ],
-        "version": 4,
+        "version": 5,
         "internalName": "Netnaija",       
         "url": "https://github.com/naispriv/cs-repo/raw/refs/heads/main/Netnaija.cs3",
         "name": "Netnaija"
