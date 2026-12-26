@@ -24,6 +24,7 @@
     {
         "iconUrl": "https://i.ibb.co.com/YFbP1FSr/icon.png",
         "apiVersion": 1,
+        "fileHash": "sha256-e95dc35a3bae09dc5e6fbbce0f3e8849f1ae609addde096da1f1c8c1287438f7",
         "repositoryUrl": "https://naisflix.xo.je/z/",
         "fileSize": 75157,
         "status": 1,
@@ -36,7 +37,7 @@
             "TvSeries",
             "Movie"            
         ],
-        "version": 2,
+        "version": 3,
         "internalName": "Netnaija",       
         "url": "https://github.com/naispriv/cs-repo/raw/refs/heads/main/Netnaija.cs3",
         "name": "Netnaija"
