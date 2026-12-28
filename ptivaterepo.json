@@ -36,7 +36,7 @@
             "TvSeries",
             "Movie"            
         ],
-        "version": 6,
+        "version": 1,
         "internalName": "Netnaija",       
         "url": "https://github.com/naispriv/cs-repo/raw/refs/heads/main/NetnaijaSaja.cs3",
         "name": "Netnaija"
@@ -218,7 +218,7 @@
         "apiVersion": 1,
         "fileHash": "sha256-0f5e26c416da72f93fc73b2425333ee5d638b96fcc981190e17a97bc586bb508",       
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "fileSize": 212391,
+        "fileSize": 222815,
         "status": 1,
         "language": "id",
         "authors": [
@@ -231,15 +231,15 @@
         ],
         "version": 11,
         "internalName": "LayarKacaProvider",
-        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1497/LayarKacaProvider.cs3",
+        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1501/LayarKacaProvider.cs3",
         "name": "LayarKacaProvider"
     },
     {
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
         "apiVersion": 1,
-        "fileHash": "sha256-ba0a8045ea4172579081ad0cdfb3498e137854e88254acc1195d37cf268b9a68",       
+        "fileHash": "sha256-661cfe6eae8fc2ccf552630ae3d5cf6eb4825161ff77f35bba5f6727f5d07c7b",       
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "fileSize": 2453910,
+        "fileSize": 2592645,
         "status": 1,
         "language": "en",
         "authors": [
@@ -253,10 +253,10 @@
             "Cartoon",
             "TvSeries"
         ],
-        "version": 778,
+        "version": 779,
         "internalName": "StreamPlay",
         "description": "#1 best extention based on MultiAPI",
-        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1497/StreamPlay.cs3",
+        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1501/StreamPlay.cs3",
         "name": "StreamPlay"
     },
     {
@@ -264,7 +264,7 @@
         "fileHash": "sha256-b93a75d2a416a0aa6a957463f6288a22ec5518f29fe39fbff4e2cbd64fd2a6b2",
         "apiVersion": 1,
         "repositoryUrl": "https://naisflix.xo.je/z/",
-        "fileSize": 321195,
+        "fileSize": 331995,
         "status": 1,
         "language": "id",
         "authors": [
@@ -279,7 +279,7 @@
         ],
         "version": 31,
         "internalName": "Idlix",
-        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1497/IdlixProvider.cs3",
+        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1501/IdlixProvider.cs3",
         "name": "Idlix"
     },
     {
