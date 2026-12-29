@@ -230,16 +230,16 @@
             "TvSeries"
         ],
         "version": 11,
-        "internalName": "LayarKacaProvider",
-        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1501/LayarKacaProvider.cs3",
-        "name": "LayarKacaProvider"
+        "internalName": "LayarKaca",
+        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1508/LayarKacaProvider.cs3",
+        "name": "LayarKaca"
     },
     {
         "iconUrl": "https://i3.wp.com/yt3.googleusercontent.com/ytc/AIdro_nCBArSmvOc6o-k2hTYpLtQMPrKqGtAw_nC20rxm70akA=s900-c-k-c0x00ffffff-no-rj?ssl=1",
         "apiVersion": 1,
-        "fileHash": "sha256-661cfe6eae8fc2ccf552630ae3d5cf6eb4825161ff77f35bba5f6727f5d07c7b",       
+        "fileHash": "sha256-80a747f8584cc6a75ffa2143d8b2b4169daca98907cfa1b1935665d3321ad81b",       
         "repositoryUrl": "https://github.com/phisher98/cloudstream-extensions-phisher",
-        "fileSize": 2592645,
+        "fileSize": 2596949,
         "status": 1,
         "language": "en",
         "authors": [
@@ -253,10 +253,10 @@
             "Cartoon",
             "TvSeries"
         ],
-        "version": 779,
+        "version": 780,
         "internalName": "StreamPlay",
         "description": "#1 best extention based on MultiAPI",
-        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1501/StreamPlay.cs3",
+        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1508/StreamPlay.cs3",
         "name": "StreamPlay"
     },
     {
@@ -279,7 +279,7 @@
         ],
         "version": 31,
         "internalName": "Idlix",
-        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1501/IdlixProvider.cs3",
+        "url": "https://cdn.jsdelivr.net/gh/xr3ed/xr3ed-Repo@build-1508/IdlixProvider.cs3",
         "name": "Idlix"
     },
     {
