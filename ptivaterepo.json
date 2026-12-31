@@ -1,17 +1,17 @@
 [
     {
-        "url": "https://raw.githubusercontent.com/ExtremeBoyGG/nonton-indo/builds/MovieBox.cs3",
+        "url": "https://raw.githubusercontent.com/bikinveo-hash/RepairPremium_Repo/builds/Moviebox.cs3",
     "status": 1,
-    "version": 6,
+    "version": 26,
     "name": "MovieBox",
     "internalName": "MovieBox",
     "description": "MovieBox HD",
     "authors": [
       "aldry84"
     ],
-    "fileSize": 122372,
+    "fileSize": 131269,
     "repositoryUrl": "https://naisflix.xo.je/z/",
-    "language": "id",
+    "language": "en",
     "tvTypes": [
       "AsianDrama",
       "TvSeries",
@@ -19,7 +19,7 @@
     ],
     "iconUrl": "https://i.ibb.co.com/YFbP1FSr/icon.png",
     "apiVersion": 1,
-    "fileHash": "sha256-ffea6b3a3a56a9dec191ca070ebdcbe70733f2920a0e32bd97712581455dff8e"
+    "fileHash": "sha256-a7d545cd40b8f6e4d65c3dff64b89d9d496a74fe8d0a47565a05a86be42110bd"
     },
     {
         "iconUrl": "https://cdn.aptoide.com/imgs/9/7/c/97c80794a7f0fc0b43ea49090343c49d_icon.png",
