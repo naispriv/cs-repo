@@ -42,37 +42,15 @@
         "name": "Netnaija"
     },   
     {
-        "iconUrl": "https://i.ibb.co.com/YFbP1FSr/icon.png",
-        "iconUrl": "https://i.ibb.co.com/YFbP1FSr/icon.png",
-        "apiVersion": 1,
-        "fileHash": "sha256-902b30af1faf8af2144604a73e91df7dc1fb282ed53eabd9573494408f76b0fe",       
-        "repositoryUrl": "https://naisflix.xo.je/z/",
-        "fileSize": 41940,
-        "status": 0,
-        "language": "id",
-        "authors": [
-            "NivinCNC,Phisher98"
-        ],
-        "tvTypes": [
-            "Movie",
-            "Series"
-        ],
-        "version": 14,
-        "internalName": "MovieBox🤕 lite",
-        "description": "Moviebox🤕 Lite max resolusi 480p",
-        "url": "https://raw.githubusercontent.com/Pendztagram/extcloud/builds/MovieBoxProvider.cs3",
-        "name": "MovieBox🤕 lite"
-    },
-    {
-        "url": "https://raw.githubusercontent.com/bikinveo-hash/RepairPremium_Repo/builds/Sflix.cs3",
-    "status": 0,
-    "version": 3,
+        "url": "https://raw.githubusercontent.com/kingpoky/cloudstream-repo/builds/Sflix.cs3",
+    "status": 1,
+    "version": 5,
     "name": "Sflix",
     "internalName": "Sflix",
     "authors": [
       "AdiManu"
     ],
-    "fileSize": 35720,
+    "fileSize": 36607,
     "repositoryUrl": "https://naisflix.xo.je/z/",
     "language": "id",
     "tvTypes": [
@@ -83,7 +61,7 @@
     ],
     "iconUrl": "https://sflix.film/favicon.ico",
     "apiVersion": 1,
-    "fileHash": "sha256-e43429071f393c931421cf34a5c20663927e8b4a37828cb5d20dbf1467880d04"
+    "fileHash": "sha256-2eb9e4d4f3fad9c3a1b82d1d96a45c56a92596490f63d639321da374ba5694d7"
     },
     {
         "url": "https://raw.githubusercontent.com/bikinveo-hash/RepairPremium_Repo/builds/OppaDrama.cs3",
